@@ -1,0 +1,6 @@
+48. Verifiable-Digital-Identity-for-Refugees-and-Displaced-Persons
+Sector: Social/Identity
+
+Concept Overview: Over a billion people globally lack official identity documents, which severely limits their access to essential services. This problem is particularly acute for refugees and displaced persons, who may have lost their documents or are not recognized by their host country. This project creates a self-sovereign identity system, potentially managed by aid organizations like the UNHCR, to provide these vulnerable populations with a persistent and verifiable digital identity.
+
+Stacks-Specific Implementation: Each individual is issued a BNS identity, which they control with a key that can be managed through a user-friendly mobile app. Verified credentials, such as an identity attestation from the UNHCR or proof of vaccination from a clinic, are issued as signed, on-chain records linked to their BNS name. The system's foundation on Stacks, and therefore Bitcoin, makes it more resilient, censorship-resistant, and durable than any centralized database, which is critical for an identity system designed to serve the world's most vulnerable.

@@ -1,0 +1,38 @@
+[project]
+name = 'Verifiable-Digital-Identity-for-Refugees-and-Displaced-Persons'
+description = ''
+authors = []
+telemetry = false
+cache_dir = '.\.cache'
+requirements = []
+[contracts.attestation-authority-registry]
+path = 'contracts/attestation-authority-registry.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.bns-digital-identity-registry]
+path = 'contracts/bns-digital-identity-registry.clar'
+clarity_version = 3
+epoch = '3.2'
+
+[contracts.credential-disclosure-access-control]
+path = 'contracts/credential-disclosure-access-control.clar'
+clarity_version = 3
+epoch = 'latest'
+
+[contracts.verified-credential-attestation]
+path = 'contracts/verified-credential-attestation.clar'
+clarity_version = 3
+epoch = '3.2'
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
